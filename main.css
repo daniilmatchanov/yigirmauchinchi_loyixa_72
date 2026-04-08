@@ -1,0 +1,59 @@
+header,
+nav,
+aside,
+footer {
+    background: #b89b1c;
+    text-align: center;
+    padding: 20px;
+    font-size: 30px;
+    font-weight: bold;
+}
+body{
+    margin: 0 auto;
+    width: 80%;
+}
+nav {
+    background: purple;
+    display: flex;
+    justify-content: space-around;
+    padding: 15px;
+}   
+
+nav a {
+    color: black;
+    text-decoration: underline;
+}
+
+.container {
+    display: flex;
+}
+
+
+.sections {
+    width: 70%;
+}
+
+.sections section {
+    height: 180px;
+    background: limegreen;
+    border: 2px solid blue;
+    font-size: 28px;
+    font-weight: bold;
+    padding: 10px;
+}
+
+aside {
+    width: 30%;
+    background: rgb(255, 123, 0);
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+footer {
+    background: brown;
+    padding: 20px;
+    font-size: 25px;
+    font-weight: bold;
+}
